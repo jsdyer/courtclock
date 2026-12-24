@@ -1,7 +1,4 @@
-// Keep transformations separate from the DOM so they can be tested directly.
-export function cleanLines(text) {
-  if (typeof text !== 'string') throw new TypeError('Expected text');
-  const lines = text.split(/\r\n|\r|\n/).map(line => line.trim()).filter(Boolean);
-  const unique = [...new Set(lines)];
-  return { text: unique.join('\n'), count: unique.length, removed: lines.length - unique.length };
-}
+export function share(n,t){return n==null||!t?null:100*n/t}
+export function metric(r,mode){return !r?null:mode==='long'?share(r.at(-1),r[1]):mode==='total'?r[1]:r[0]}
+export function prev(y){return y.split('/').map(i=>+i-1).join('/')}
+export function format(v,mode){return v==null?'—':mode==='long'?v.toFixed(1)+'%':v.toLocaleString('en-CA')+(mode==='days'?' days':'')}

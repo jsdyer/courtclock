@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "courtclock",
+  "title": "Court Clock",
+  "description": "Compare the median duration of completed adult criminal cases with the number that took more than a year. Explore offences and reporting jurisdictions.",
+  "category": "explorers",
+  "tags": [
+    "court delays",
+    "Jordan",
+    "criminal courts",
+    "median days",
+    "offences",
+    "Statistics Canada",
+    "elapsed time",
+    "court cases"
+  ],
+  "icon": "gavel",
+  "url": "/courtclock/",
+  "source": "https://github.com/jsdyer/courtclock",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Statistics Canada’s adult criminal court survey reports elapsed time from first appearance to final decision. Reporting coverage varies."
   }
 }
